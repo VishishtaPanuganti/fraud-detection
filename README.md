@@ -79,13 +79,22 @@ This pipeline ensures proper preprocessing and improves fraud detection performa
 
 ## 📊 Dataset
 
-The dataset contains transaction information such as:
+The dataset used in this project contains transaction information such as:
 
 * Transaction type
 * Transaction amount
 * Sender balance before and after transaction
 * Receiver balance before and after transaction
-* Fraud label
+* Fraud label indicating whether the transaction is fraudulent
+
+⚠️ The dataset is **not included in this repository** because it exceeds GitHub's file size limit.
+
+You can download a similar dataset from:
+
+https://www.kaggle.com/datasets/ealaxi/paysim1
+
+After downloading, place the dataset file in the project folder before running the notebook or the Streamlit application.
+
 
 ---
 
